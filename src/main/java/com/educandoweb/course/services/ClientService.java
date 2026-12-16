@@ -106,6 +106,7 @@ public class ClientService {
 	        entityPJ.setCorporateName(objPJ.getCorporateName());
 	        entityPJ.setCnpj(objPJ.getCnpj());
 	        entityPJ.setStateRegistration(objPJ.getStateRegistration());
+	        entityPJ.setBranch(objPJ.getBranch());
 	    }		
 	}
 	

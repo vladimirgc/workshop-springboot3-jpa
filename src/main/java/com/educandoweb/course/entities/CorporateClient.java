@@ -17,12 +17,14 @@ public class CorporateClient extends Client {
 	private String cnpj;
 	private String corporateName;
 	private String stateRegistration;
+	private String branch;
 	
-	public CorporateClient(String cnpj, String corporateName, String stateRegistration) {
+	public CorporateClient(String cnpj, String corporateName, String stateRegistration, String branch) {
 		super();
 		this.cnpj = cnpj;
 		this.corporateName = corporateName;
 		this.stateRegistration = stateRegistration;
+		this.branch = branch;
 	}
 
 	public CorporateClient() {
@@ -35,7 +37,7 @@ public class CorporateClient extends Client {
             String addressLine2, String city, String state,
             String postalCode, String email, String phone,
             String cnpj, String corporateName,
-            String stateRegistration) {
+            String stateRegistration, String branch) {
 
 			super(id, street, number, addressLine2, city, state,
 				postalCode, email, phone);
@@ -43,6 +45,7 @@ public class CorporateClient extends Client {
 			this.cnpj = cnpj;
 			this.corporateName = corporateName;
 			this.stateRegistration = stateRegistration;
+			this.branch = branch;
 }
 
 
@@ -68,6 +71,14 @@ public class CorporateClient extends Client {
 
 	public void setStateRegistration(String stateRegistration) {
 		this.stateRegistration = stateRegistration;
+	}
+	
+	public String getBranch() {
+		return branch;
+	}
+
+	public void setBranch(String branch) {
+		this.branch = branch;
 	}
 
 	@Override

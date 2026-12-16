@@ -132,8 +132,8 @@ public class TestConfig implements CommandLineRunner{
 		IndividualClient u11 = new IndividualClient(null, "Rua Sete de Setembro", "1100", "", "Salvador", "BA", "40060-001", "camila@gmail.com", "111111111", "99900011122", "Camila Fernandes");
 		IndividualClient u12 = new IndividualClient(null, "Avenida Brasil", "1200", "", "Brasília", "DF", "70040-010", "marcos@gmail.com", "121212121", "00011122233", "Marcos Silva");
 		
-		CorporateClient c1 = new CorporateClient(null, "Business Ave", "500", "Suite 10", "Los Angeles", "CA", "90001", "contact@techcorp.com", "444444444", "11222333000199", "Tech Corp", "123456789");
-		CorporateClient c2 = new CorporateClient(null, "Industrial Road", "800", "", "Houston", "TX", "77001", "finance@buildit.com", "555555555", "99888777000155", "BuildIt Ltd", "987654321");
+		CorporateClient c1 = new CorporateClient(null, "Business Ave", "500", "Suite 10", "Los Angeles", "CA", "90001", "contact@techcorp.com", "444444444", "11222333000199", "Tech Corp", "123456789", "LA");
+		CorporateClient c2 = new CorporateClient(null, "Industrial Road", "800", "", "Houston", "TX", "77001", "finance@buildit.com", "555555555", "99888777000155", "BuildIt Ltd", "987654321", "HT");
 
 		Shipment sh1 = new Shipment(null, car1, "ABCX19633", Instant.parse("2019-06-30T10:53:07Z"), "", "Atraso devido a greve dos correios");
 		Shipment sh2 = new Shipment(null, car3, "SXCV-5526", Instant.parse("2019-09-30T10:53:07Z"), "", "");
