@@ -93,4 +93,13 @@ public class OrderResource {
 	    return ResponseEntity.noContent().build();
 	    }
 	
+	@GetMapping("/client/{clientId}")
+	public ResponseEntity<List<Order>> buscarPorCliente(
+	        @PathVariable Long clientId) {
+
+	    List<Order> orders = service.buscarPorCliente(clientId);
+
+	    return ResponseEntity.ok(orders);
+	}
+	
 }

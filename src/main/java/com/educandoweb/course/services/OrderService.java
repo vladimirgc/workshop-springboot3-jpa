@@ -146,6 +146,10 @@ public class OrderService {
             throw new ResourceNotFoundException("Pedido não encontrado. ID: " + id);
         }
     }
+    
+    public List<Order> buscarPorCliente(Long clientId) {
+        return repository.findByClientId(clientId);
+    }
 
     
 
