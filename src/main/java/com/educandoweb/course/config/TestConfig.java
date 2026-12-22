@@ -92,17 +92,17 @@ public class TestConfig implements CommandLineRunner{
 		brandRepository.saveAll(Arrays.asList(b1, b2, b3, b4, b5, b6, b7, b8));
 		carrierRepository.saveAll(Arrays.asList(car1, car2, car3, car4, car5));
 		
-		Product p1 = new Product(null, "The Lord of the Rings", "Lorem ipsum dolor sit amet, consectetur.", 90.5,"", "2093035968245");
+		Product p1 = new Product(null, "The Lord of the Rings", "Lorem ipsum dolor sit amet, consectetur.", 90.5, 80.0, "", "2093035968245");
 		p1.setBrand(b3);
-		Product p2 = new Product(null, "Smart TV", "Nulla eu imperdiet purus. Maecenas ante.", 2190.0, "", null);
+		Product p2 = new Product(null, "Smart TV", "Nulla eu imperdiet purus. Maecenas ante.", 2190.0, 2000.0, "", null);
 		p2.setBrand(b7);
-		Product p3 = new Product(null, "Macbook Pro", "Nam eleifend maximus tortor, at mollis.", 1250.0, "", null);
+		Product p3 = new Product(null, "Macbook Pro", "Nam eleifend maximus tortor, at mollis.", 1250.0, 1000.0, "", null);
 		p3.setBrand(b2);
-		Product p4 = new Product(null, "PC Gamer", "Donec aliquet odio ac rhoncus cursus.", 1200.0, "", null);
+		Product p4 = new Product(null, "PC Gamer", "Donec aliquet odio ac rhoncus cursus.", 1200.0, 1000.0, "", null);
 		p4.setBrand(b7);
-		Product p5 = new Product(null, "Rails for Dummies", "Cras fringilla convallis sem vel faucibus.", 100.99, "", null);
+		Product p5 = new Product(null, "Rails for Dummies", "Cras fringilla convallis sem vel faucibus.", 100.99, 50.0, "", null);
 		p5.setBrand(b8);
-		Product p6 = new Product(null, "Age of Empires", "Game for PC.", 135.99, "http://localhost:8080/uploads/products/4eecf924_Age_of_Empires_II.jpg", "5488194547672");
+		Product p6 = new Product(null, "Age of Empires", "Game for PC.", 135.99, 130.0, "http://localhost:8080/uploads/products/4eecf924_Age_of_Empires_II.jpg", "5488194547672");
 		p6.setBrand(b1);
 		
 		productRepository.saveAll(Arrays.asList(p1, p2, p3, p4, p5, p6));

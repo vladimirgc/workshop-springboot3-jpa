@@ -56,6 +56,7 @@ public class ProductService {
 		entity.setName(obj.getName());
 		entity.setDescription(obj.getDescription());
 		entity.setPrice(obj.getPrice());
+		entity.setCostPrice(obj.getCostPrice());
 		entity.setImgUrl(obj.getImgUrl());
 		entity.setBarCode(obj.getBarCode());
 	}

@@ -37,6 +37,7 @@ public class Product implements Serializable{
 	private String name;
 	private String description;
 	private Double price;
+	private Double costPrice;
 	private String imgUrl;
 	@Column(unique = true, nullable = true)
 	private String barCode;
@@ -59,12 +60,13 @@ public class Product implements Serializable{
 		
 	}
 
-	public Product(Long id, String name, String description, Double price, String imgUrl, String barCode) {
+	public Product(Long id, String name, String description, Double price, Double costPrice, String imgUrl, String barCode) {
 		super();
 		this.id = id;
 		this.name = name;
 		this.description = description;
 		this.price = price;
+		this.costPrice = costPrice;
 		this.imgUrl = imgUrl;
 		this.barCode = barCode;
 	}
@@ -99,6 +101,14 @@ public class Product implements Serializable{
 
 	public void setPrice(Double price) {
 		this.price = price;
+	}
+
+	public Double getCostPrice() {
+		return costPrice;
+	}
+
+	public void setCostPrice(Double costPrice) {
+		this.costPrice = costPrice;
 	}
 
 	public String getImgUrl() {
